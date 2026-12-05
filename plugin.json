@@ -1,0 +1,13 @@
+{
+  "id": "brudvik.example",
+  "name": "Example",
+  "description": "Answers searches that start with 'example'.",
+  "version": "1.0.0",
+  "author": "Morten Brudvik",
+  "protocolVersion": 1,
+  "minIgnisVersion": "2.1.0",
+  "run": { "command": "Example.exe" },
+  "keyword": "example",
+  "permissions": [],
+  "logLevel": "Info"
+}
